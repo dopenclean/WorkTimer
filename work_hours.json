@@ -1,0 +1,28 @@
+{
+  "sessions": [
+    {
+      "date": "2026-02-17",
+      "start_time": "02:22:48",
+      "end_time": "02:22:49",
+      "total_seconds": 0,
+      "total_hours": 0.0,
+      "pause_time_seconds": 0
+    },
+    {
+      "date": "2026-02-17",
+      "start_time": "02:22:50",
+      "end_time": "02:22:50",
+      "total_seconds": 0,
+      "total_hours": 0.0,
+      "pause_time_seconds": 0
+    },
+    {
+      "date": "2026-02-17",
+      "start_time": "02:22:51",
+      "end_time": "02:22:55",
+      "total_seconds": 4,
+      "total_hours": 0.0,
+      "pause_time_seconds": 0
+    }
+  ]
+}
